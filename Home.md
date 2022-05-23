@@ -1,3 +1,4 @@
 Welcome to the FabAPP wiki!
 
-This is a short guide on compiling this application for your OS.
+To compile this application for your OS, click on the next page:<br>
+<a href=""> How to compile this app</a>
